@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TOUCH#16 - Registrasi Tiket</title>
+
+    <link rel="stylesheet" href="desain.css">
+</head>
+
+<body>
+
+    <div class="card">
+
+        <!-- HALAMAN PILIH TIKET -->
+        <div id="halamanTiket">
+
+            <h2>TOUCH#16</h2>
+
+            <p class="subtitle">Registrasi Tiket</p>
+
+            <div class="garis"></div>
+
+            <label>Pilih Jumlah Tiket:</label>
+
+            <div class="grid-tiket">
+
+                <button onclick="pilihTiket(1)">
+                    <strong>1</strong>
+                    <span>Orang</span>
+                </button>
+
+                <button onclick="pilihTiket(2)">
+                    <strong>2</strong>
+                    <span>Orang</span>
+                </button>
+
+                <button onclick="pilihTiket(3)">
+                    <strong>3</strong>
+                    <span>Orang</span>
+                </button>
+
+                <button onclick="pilihTiket(4)">
+                    <strong>4</strong>
+                    <span>Orang</span>
+                </button>
+
+                <button onclick="pilihTiket(5)">
+                    <strong>5</strong>
+                    <span>Orang</span>
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- HALAMAN DATA PESERTA -->
+        <div id="halamanData" style="display:none;">
+
+            <h2>TOUCH#16</h2>
+
+            <p class="subtitle">Data Peserta</p>
+
+            <div class="garis"></div>
+
+            <form id="formPeserta" enctype="multipart/form-data">
+
+            </form>
+
+            <button type="button" class="tombol-utama"
+                    onclick="kePembayaran()">
+                Pembayaran
+            </button>
+
+            <button type="button" class="tombol-kembali"
+                    onclick="kembali()">
+                Kembali
+            </button>
+
+        </div>
+
+        <!-- HALAMAN PILIH PEMBAYARAN -->
+        <div id="halamanPembayaran" style="display:none;">
+
+            <h2>TOUCH#16</h2>
+
+            <p class="subtitle">Metode Pembayaran</p>
+
+            <div class="garis"></div>
+
+            <label>Pilih Metode Pembayaran:</label>
+
+            <div class="pilihan-pembayaran">
+
+                <label class="opsi-pembayaran">
+
+                    <input type="radio"
+                           name="metode"
+                           value="QRIS">
+
+                    <span>
+                        <strong>QRIS</strong>
+                        <small>Bayar melalui scan QRIS</small>
+                    </span>
+
+                </label>
+
+                <label class="opsi-pembayaran">
+
+                    <input type="radio"
+                           name="metode"
+                           value="Offline">
+
+                    <span>
+                        <strong>Offline</strong>
+                        <small>Pembayaran secara langsung</small>
+                    </span>
+
+                </label>
+
+            </div>
+
+            <button type="button" class="tombol-utama"
+                    onclick="lanjutPembayaran()">
+                Selanjutnya
+            </button>
+
+            <button type="button" class="tombol-kembali"
+                    onclick="kembaliKeData()">
+                Kembali
+            </button>
+
+        </div>
+
+        <!-- HALAMAN QRIS -->
+        <div id="halamanQRIS" style="display:none;">
+
+            <h2>TOUCH#16</h2>
+
+            <p class="subtitle">Pembayaran QRIS</p>
+
+            <div class="garis"></div>
+
+            <p class="keterangan">
+                Silakan scan QRIS berikut untuk melakukan pembayaran.
+            </p>
+
+            <div class="gambar-qris">
+
+                <img src="qris.jpeg" alt="QRIS TOUCH#16">
+
+            </div>
+
+            <label>Upload Bukti Pembayaran:</label>
+
+            <input
+                type="file"
+                id="buktiPembayaran"
+                accept="image/*"
+                required
+            >
+
+            <p class="catatan">
+                Bukti pembayaran wajib dilampirkan sebelum menghubungi admin.
+            </p>
+
+            <button type="button" class="tombol-utama"
+                    onclick="chatAdminQRIS()">
+                Chat Admin WhatsApp
+            </button>
+
+            <button type="button" class="tombol-kembali"
+                    onclick="kembaliKePembayaran()">
+                Kembali
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="logika.js"></script>
+
+</body>
+</html>

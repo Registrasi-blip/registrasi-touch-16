@@ -1,0 +1,568 @@
+
+/* =========================
+   BODY
+   ========================= */
+
+body {
+    margin: 0;
+    padding: 0;
+
+    font-family: Arial, sans-serif;
+
+    background: #efe3d0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+.card {
+   align-items: center;
+    width: 700px;
+    max-width: 90%;
+
+    padding: 50px;
+
+    position: relative;
+    left: 0;
+    margin: 0 auto;
+
+
+    background: #fffaf2;
+
+    border: 1px solid #c8a77a;
+    border-radius: 20px;
+
+    box-shadow: 0 15px 35px rgba(78, 49, 27, 0.2);
+
+    box-sizing: border-box;
+}
+
+/* =========================
+   JUDUL TOUCH#16
+   ========================= */
+
+.card h2 {
+    margin: 0;
+
+    text-align: center;
+
+    color: #5a351f;
+
+    font-size: 30px;
+
+    letter-spacing: 3px;
+}
+
+/* =========================
+   SUBTITLE
+   ========================= */
+
+.subtitle {
+    margin: 8px 0 15px;
+
+    text-align: center;
+
+    color: #9a7653;
+
+    font-size: 14px;
+}
+
+/* =========================
+   GARIS DEKORASI
+   ========================= */
+
+.garis {
+    width: 65px;
+    height: 3px;
+
+    margin: 0 auto 28px;
+
+    background: #a67c52;
+
+    border-radius: 10px;
+}
+
+/* =========================
+   LABEL
+   ========================= */
+
+.card > label,
+.form label {
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: #6b4226;
+
+    font-size: 14px;
+
+    font-weight: bold;
+}
+
+/* =========================
+   GRID TIKET
+   ========================= */
+
+.grid-tiket {
+    display: grid;
+
+    grid-template-columns: repeat(6, 1fr);
+
+    gap: 12px;
+
+    margin-top: 15px;
+}
+
+/* =========================
+   TOMBOL TIKET
+   ========================= */
+
+.grid-tiket button {
+    width: 100%;
+    height: 100px;
+
+    padding: 15px;
+
+    background: #fffdf9;
+
+    border: 1px solid #c8a77a;
+
+    border-radius: 12px;
+
+    color: #6b4226;
+
+    cursor: pointer;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    transition: all 0.25s ease;
+}
+
+.grid-tiket button:nth-child(1) {
+    grid-column: 1 / 3;
+}
+
+.grid-tiket button:nth-child(2) {
+    grid-column: 3 / 5;
+}
+
+.grid-tiket button:nth-child(3) {
+    grid-column: 5 / 7;
+}
+
+.grid-tiket button:nth-child(4) {
+    grid-column: 2 / 4;
+}
+
+.grid-tiket button:nth-child(5) {
+    grid-column: 4 / 6;
+}
+
+.grid-tiket button strong {
+    font-size: 30px;
+
+    color: #6b4226;
+}
+
+.grid-tiket button span {
+    margin-top: 5px;
+
+    font-size: 13px;
+
+    color: #9a7653;
+}
+
+.grid-tiket button:hover {
+    background: #ead7bb;
+
+    border-color: #7a4b27;
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 6px 12px rgba(78, 49, 27, 0.15);
+}
+
+/* =========================
+   FORM PESERTA
+   ========================= */
+
+.peserta {
+    margin-bottom: 20px;
+
+    padding: 18px;
+
+    background: #f5eadb;
+
+    border: 1px solid #d5b88f;
+
+    border-radius: 12px;
+}
+
+.peserta h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+
+    padding-bottom: 10px;
+
+    color: #5a351f;
+
+    font-size: 17px;
+
+    border-bottom: 1px solid #d5b88f;
+}
+
+.peserta label {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #6b4226;
+
+    font-size: 13px;
+
+    font-weight: bold;
+}
+
+.peserta input {
+    width: 100%;
+
+    padding: 11px;
+
+    margin-bottom: 13px;
+
+    box-sizing: border-box;
+
+    background: #fffdf9;
+
+    border: 1px solid #c8a77a;
+
+    border-radius: 7px;
+
+    color: #4a2c1a;
+
+    font-size: 14px;
+
+    outline: none;
+}
+
+.peserta input:focus {
+    border-color: #8b5e34;
+
+    box-shadow: 0 0 0 3px rgba(139, 94, 52, 0.12);
+}
+
+/* =========================
+   INPUT UPLOAD FOTO
+   ========================= */
+
+.peserta input[type="file"] {
+    width: 100%;
+
+    padding: 10px;
+
+    margin-bottom: 13px;
+
+    box-sizing: border-box;
+
+    background: #fffdf9;
+
+    border: 1px dashed #c8a77a;
+
+    border-radius: 7px;
+
+    color: #6b4226;
+
+    font-size: 13px;
+
+    cursor: pointer;
+}
+
+.peserta input[type="file"]:focus {
+    border-color: #8b5e34;
+
+    box-shadow: 0 0 0 3px rgba(139, 94, 52, 0.12);
+}
+
+/* =========================
+   TOMBOL PEMBAYARAN
+   ========================= */
+
+.tombol-utama {
+    width: 100%;
+
+    padding: 13px;
+
+    margin-top: 12px;
+
+    background: #6b4226;
+
+    border: none;
+
+    border-radius: 8px;
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.tombol-utama:hover {
+    background: #4f2f1d;
+
+    transform: translateY(-2px);
+}
+
+/* =========================
+   TOMBOL KEMBALI
+   ========================= */
+
+.tombol-kembali {
+    width: 100%;
+
+    padding: 12px;
+
+    margin-top: 10px;
+
+    background: #ead7bb;
+
+    border: 1px solid #c8a77a;
+
+    border-radius: 8px;
+
+    color: #6b4226;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.tombol-kembali:hover {
+    background: #d8bd99;
+}
+
+/* =========================
+   PILIHAN PEMBAYARAN
+   ========================= */
+
+.pilihan-pembayaran {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+    margin-top: 20px;
+
+    margin-bottom: 20px;
+}
+
+.opsi-pembayaran {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 18px;
+
+    background: #fffdf9;
+
+    border: 1px solid #c8a77a;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.opsi-pembayaran:hover {
+    background: #ead7bb;
+
+    border-color: #7a4b27;
+}
+
+.opsi-pembayaran input {
+    width: 18px;
+
+    height: 18px;
+
+    accent-color: #6b4226;
+}
+
+.opsi-pembayaran span {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+.opsi-pembayaran strong {
+    color: #6b4226;
+
+    font-size: 16px;
+}
+
+.opsi-pembayaran small {
+    color: #9a7653;
+
+    font-size: 12px;
+}
+
+/* =========================
+   HALAMAN QRIS
+   ========================= */
+
+.keterangan {
+    text-align: center;
+
+    color: #6b4226;
+
+    font-size: 14px;
+
+    margin-bottom: 20px;
+}
+
+.gambar-qris {
+    display: flex;
+
+    justify-content: center;
+
+    margin-bottom: 20px;
+}
+
+.gambar-qris img {
+    width: 250px;
+
+    max-width: 100%;
+
+    padding: 10px;
+
+    background: white;
+
+    border: 1px solid #c8a77a;
+
+    border-radius: 12px;
+}
+
+#halamanQRIS > label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #6b4226;
+
+    font-weight: bold;
+
+    font-size: 14px;
+}
+
+#buktiPembayaran {
+    width: 100%;
+
+    padding: 10px;
+
+    box-sizing: border-box;
+
+    background: #fffdf9;
+
+    border: 1px dashed #c8a77a;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+}
+
+.catatan {
+    color: #9a7653;
+
+    font-size: 12px;
+
+    margin-top: 8px;
+
+    margin-bottom: 18px;
+}
+
+/* =========================
+   ANIMASI HALAMAN DATA
+   ========================= */
+
+#halamanData,
+#halamanPembayaran,
+#halamanQRIS {
+    animation: muncul 0.35s ease;
+}
+
+@keyframes muncul {
+    from {
+        opacity: 0;
+
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   RESPONSIVE HP
+   ========================= */
+
+@media (max-width: 500px) {
+
+    .card {
+        width: 90%;
+
+        max-width: 90%;
+
+        padding: 22px;
+
+        left: 0;
+    }
+
+    .card h2 {
+        font-size: 25px;
+    }
+
+    .grid-tiket {
+        gap: 8px;
+    }
+
+    .grid-tiket button {
+        height: 85px;
+
+        padding: 10px;
+    }
+
+    .grid-tiket button strong {
+        font-size: 26px;
+    }
+
+    .grid-tiket button span {
+        font-size: 12px;
+    }
+
+    .gambar-qris img {
+        width: 220px;
+    }
+
+}
